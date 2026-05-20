@@ -1,7 +1,7 @@
 """Basic sanity tests for correct_lines()."""
 from __future__ import annotations
 
-from correct import correct_lines
+from table_gt_line_corrector import correct_lines
 
 
 def _minimal_gt():

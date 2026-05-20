@@ -1,4 +1,4 @@
-# table-gt-correct
+# table-gt-line-corrector
 
 Drawing-priority gridline corrector for **docling-format** table GT.
 
@@ -33,7 +33,7 @@ Requires Python ≥ 3.10 and PyMuPDF.
 ## Quickstart
 
 ```python
-from correct import correct_lines
+from table_gt_line_corrector import correct_lines
 
 gt = json.load(open("path/to/table_gt.json"))
 result = correct_lines(
@@ -55,18 +55,18 @@ Output preserves the input schema. Only `h_lines`, `v_lines`, and a new
 
 ## Validation metrics (optional)
 
-`correct.metrics` provides quality metrics for comparing two line sets
+`table_gt_line_corrector.metrics` provides quality metrics for comparing two line sets
 on the same table (e.g. before vs after correction, this corrector vs
 another):
 
 ```python
-from correct.metrics import (
+from table_gt_line_corrector.metrics import (
     word_straddle_ratio,
     drawing_align_ratio,
     drawing_coverage_ratio,
     cell_containment_ratio,
 )
-from correct.pdf_signals import (
+from table_gt_line_corrector.pdf_signals import (
     extract_word_bboxes_local,
     extract_drawn_segments_local,
     cluster_segments_to_anchors,
